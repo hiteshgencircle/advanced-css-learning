@@ -1,0 +1,56 @@
+:root{
+    --font-base: 1rem;
+    --ratio: 1.25;
+
+    --step-0: var(--font-base);
+    --step-1: cals(var(--font-base) * var(--ratio));
+}
+
+html{
+    font-size: 100%;
+}
+
+body{
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+@font-face {
+    font-family: "SpecialElite";
+    src: url("fonts/SpecialElite-Regular.ttf") format('ttf');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap; /* show fallback text immediately, prevents invisible text while the font downloads. */
+}
+h1{
+  font-size: var(--step-1);
+}
+p{
+    font-size: var(--step-0);
+}
+.font-family-testing{
+    font-family: SpecialElite, SansSerif;
+
+}
+.font-size-testing1{
+    font-size:32px;
+}
+.font-size-testing2{ /*recommeded*/
+    font-size: 2rem;
+}
+.font-size-testing3{
+    font-size: 1.5em;
+}
+.font-size-testing4 {
+    /* clamp(MIN, PREFERRED, MAX) */
+    font-size: clamp(1.75rem, 1rem + 3vw, 3rem);
+}
+.line-height-testin-1{
+    line-height: 1.2;
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-underline-offset: 10px; /* push underline away from the text */
+}
+.long-text-1{
+    hyphens: auto;
+    overflow-wrap: break-word;
+}
