@@ -1,2 +1,2 @@
-# advanced-css-learning
-Advanced CSS Learning
+# basic-css-learning
+basic CSS Learning
