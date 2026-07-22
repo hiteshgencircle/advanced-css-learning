@@ -146,3 +146,35 @@ Every HTML element generates a box, and each box has an outer display type (how 
 @media (prefers-contrast: more) {
     .conic-gradient { color: #000; }
 }
+.background-practices-1{
+    height: 500px;
+    background-image:
+            linear-gradient(rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6)),  /* dark overlay — TOP */
+            url("https://picsum.photos/id/237/200/300");
+    background-repeat: no-repeat;
+    background-size: 200px auto;
+    background-position: right 60px bottom 100px;
+    background-attachment: fixed;
+    background-clip: border-box;
+
+
+}
+.gradient-text {
+    background-image: linear-gradient(90deg, #3a7bd5, #00d2ff);
+    background-clip: text;
+    -webkit-background-clip: text;  /* still needed for Safari */
+    color: transparent;
+}
+
+.borders-1{
+    border-width: 2px;
+    border-style: solid;
+    border-color: #3a7bd5;
+    border-radius: 30px / 20px;
+    /*box-shadow:*/
+    /*        0 1px 2px rgb(0 0 0 / 0.07),*/
+    /*        0 2px 4px rgb(0 0 0 / 0.07),*/
+    /*        0 4px 8px rgb(0 0 0 / 0.07),*/
+    /*        0 8px 16px rgb(0 0 0 / 0.07);*/
+    box-shadow: 0 0 0 3px #fff, 0 0 0 6px #3a7bd5; /* white gap, then blue ring */
+}
