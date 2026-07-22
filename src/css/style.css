@@ -109,3 +109,40 @@ Every HTML element generates a box, and each box has an outer display type (how 
     gap: 1rem;
     border: 1px solid black;
 }
+.grid-1{ background: #ff57331a; }
+.grid-2{ background: rgb(255 87 51 / 0.5); } /*`new syntax old one is comma seprated */
+/*hsl() — hue, saturation, lightness*/
+.grid {background: hsl(9 100% 60% / 0.5);}
+/*Modern color spaces: oklch(), lch(), lab()*/
+.font-family-testing{background: oklch(0.7 0.15 30); /* HSL has a flaw: equal lightness values don't look equally bright across hues (yellow at 50% looks much brighter than blue at 50%). oklch() fixes this with perceptually uniform lightness */}
+.font-size-testing1{background: hsl(8 79% 66%);} /*same color as applied in oklch but */
+.button {
+    color: #3a7bd5;
+    border: 2px solid currentColor;  /* border matches the text color automatically */
+}
+
+.color-mix-example-1{
+    font-size: 28px;
+    line-height: 1.5;
+    background: color-mix(in oklch, #3a7bd5 80%, white); /*lighter tint*/
+}
+
+.linear-gradient{
+    background: linear-gradient(90deg, #3a7bd5, #00d2ff);
+    margin-top: 30px;
+    height: 50px;
+}
+.radial-gradient{
+    height: 50px;
+    margin-top: 30px;
+    background: radial-gradient(circle at top left, #fff, #3a7bd5);
+}
+.conic-gradient{
+    color: #ffffff;
+    height: 100px;
+    margin-top: 30px;
+    background: conic-gradient(red, orange, yellow, green, blue, violet, red);;
+}
+@media (prefers-contrast: more) {
+    .conic-gradient { color: #000; }
+}
