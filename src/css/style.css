@@ -178,3 +178,17 @@ Every HTML element generates a box, and each box has an outer display type (how 
     /*        0 8px 16px rgb(0 0 0 / 0.07);*/
     box-shadow: 0 0 0 3px #fff, 0 0 0 6px #3a7bd5; /* white gap, then blue ring */
 }
+
+/*responsive media queries*/
+/*@media <media-type> and (<media-feature>)  / mobile first */
+/*conditions - and , "," , not*/
+/*modern range syntax - @media(width >= 768px) / for old browsers use min, max */
+/*beyond width - orientation = landscape/portrait , aspect ratio = min-aspect-ratio = 16/9*/
+/*for fewer media queries the modern approach is using clamp()*/
+/*viewport unites, including mobile-safe ones. | min-height: 100dvh;*/
+@media(prefers-color-scheme: dark){
+    .font-family-testing{background: oklch(0.29 0.03 39.7); /* HSL has a flaw: equal lightness values don't look equally bright across hues (yellow at 50% looks much brighter than blue at 50%). oklch() fixes this with perceptually uniform lightness */
+        color: white;
+    }
+
+}
