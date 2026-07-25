@@ -200,3 +200,16 @@ p:nth-of-type(2) { background: black; color:white; }
 li:not(:last-child){margin-bottom: 8px;}
 .is-pseudo-example :is(span, .lorem-1){background: antiquewhite}
 .is-pseudo-example :where(p){margin:0;}
+
+
+/*----------------*/
+/*Transitions concept*/
+.transition-example-1{
+    background: #3a7bd5;
+    width: 50px;
+    height: 30px;
+    transition: background 0.3s ease;
+}
+.transition-example-1:hover{
+    background: #2c5aa0;
+}
